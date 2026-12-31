@@ -11,21 +11,9 @@ readme = "README.md"
 homepage = "https://github.com/alpheusday/workspace_root.rs"
 repository = "https://github.com/alpheusday/workspace_root.rs"
 license = "MIT"
-keywords = [
-    "get",
-    "workspace",
-    "root",
-    "fs",
-    "util",
-]
-categories = [
-    "filesystem"
-]
-include = [
-    "src/*", 
-    "Cargo.toml",
-    "README.md",
-]
+keywords = ["get", "workspace", "root", "fs", "util"]
+categories = ["filesystem"]
+include = ["src/*", "Cargo.toml", "README.md"]
 
 [package.metadata.docs.rs]
 features = ["all"]
