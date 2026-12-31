@@ -8,7 +8,6 @@ description = """
 A utility to get workspace root
 """
 readme = "README.md"
-homepage = "https://github.com/alpheusday/workspace_root.rs"
 repository = "https://github.com/alpheusday/workspace_root.rs"
 license = "MIT"
 keywords = ["get", "workspace", "root", "fs", "util"]
