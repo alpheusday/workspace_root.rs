@@ -39,6 +39,8 @@ jobs:
               uses: actions-rust-lang/setup-rust-toolchain@v2
               with:
                   toolchain: ${{ matrix.rust.code }}
+                  build-warnings: ""
+                  rustflags: "-D warnings"
 
             - name: Run tests
               run: just test
